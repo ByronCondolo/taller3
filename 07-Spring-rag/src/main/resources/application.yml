@@ -1,0 +1,10 @@
+server:
+  port: 8090
+
+spring:
+  ai:
+    openai:
+      api-key: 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
+      base-url: https://api.groq.com/openai/v1
+      chat:
+        model: qwen/qwen3.8-27b

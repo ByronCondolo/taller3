@@ -1,0 +1,24 @@
+server:
+  port: 8090
+  error:
+    include-message: always
+    include-exception: true
+
+
+spring:
+  ai:
+    openai:
+      api-key: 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
+      base-url: https://api.groq.com/openai/v1
+      chat:
+        model: qwen/qwen3.8-27b
+        temperature: 0.7
+        max-tokens: 1024
+
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: DEBUG
+    org.springframework.ai.chat.client.advisor: DEBUG
+
+
+
